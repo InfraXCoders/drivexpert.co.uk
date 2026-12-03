@@ -709,3 +709,17 @@ ul { list-style: none; }
 .nervous-cta { display: flex; flex-wrap: wrap; justify-content: center; gap: .8rem; margin-top: 1.8rem; }
 @media (max-width: 1024px) { .nervous-grid { grid-template-columns: repeat(3, 1fr); } }
 @media (max-width: 640px) { .nervous-grid { grid-template-columns: 1fr 1fr; } .nervous-cta .btn { flex: 1; } }
+
+/* ---- Reviews button ---- */
+.reviews-btn { margin-top: 1rem; }
+.reviews .section-sub { margin-top: .6rem; color: var(--ink-2); }
+
+/* ---- Quick booking ---- */
+.book { background: var(--surface); }
+.book .section-sub { max-width: 600px; margin: .8rem auto 0; color: var(--ink-2); }
+.book-form { max-width: 760px; margin: 1.6rem auto 0; background: var(--bg); border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 1.5rem; box-shadow: var(--shadow-sm); }
+.book-form .row { display: grid; grid-template-columns: 1fr 1fr; gap: .7rem; margin-bottom: .7rem; }
+.book-form .row:last-child { margin-bottom: 0; }
+.book-form input, .book-form select { width: 100%; padding: .8rem .9rem; border: 1px solid var(--line); border-radius: 10px; background: #fff; font: inherit; }
+.book-form input:focus, .book-form select:focus { outline: 2px solid var(--brand); border-color: var(--brand); }
+@media (max-width: 640px) { .book-form { padding: 1.1rem; } .book-form .row { grid-template-columns: 1fr; } .book-form input, .book-form select { font-size: 16px; } }

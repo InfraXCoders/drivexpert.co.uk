@@ -235,3 +235,18 @@ document.querySelectorAll('.srv, .price-card, .review-img, .t-card, .trust-item,
     el.style.transition = 'opacity .5s ease, transform .5s ease';
     io.observe(el);
 });
+
+// Quick booking form -> prefilled WhatsApp message
+document.getElementById('bookForm')?.addEventListener('submit', e => {
+    e.preventDefault();
+    const f = new FormData(e.target);
+    const msg = [
+        "Hi DriveXpert, I'd like to book my first lesson.",
+        `Name: ${f.get('name')}`,
+        `Pick-up area: ${f.get('location')}`,
+        `Gearbox: ${f.get('gearbox')}`,
+        `Driving experience: ${f.get('experience')}`,
+        `Preferred times: ${f.get('times')}`
+    ].join('\n');
+    window.open('https://wa.me/447957197984?text=' + encodeURIComponent(msg), '_blank', 'noopener');
+});
