@@ -714,15 +714,6 @@ ul { list-style: none; }
 .reviews-btn { margin-top: 1rem; }
 .reviews .section-sub { margin-top: .6rem; color: var(--ink-2); }
 
-/* ---- Quick booking ---- */
-.book { background: var(--surface); }
-.book .section-sub { max-width: 600px; margin: .8rem auto 0; color: var(--ink-2); }
-.book-form { max-width: 760px; margin: 1.6rem auto 0; background: var(--bg); border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 1.5rem; box-shadow: var(--shadow-sm); }
-.book-form .row { display: grid; grid-template-columns: 1fr 1fr; gap: .7rem; margin-bottom: .7rem; }
-.book-form .row:last-child { margin-bottom: 0; }
-.book-form input, .book-form select { width: 100%; padding: .8rem .9rem; border: 1px solid var(--line); border-radius: 10px; background: #fff; font: inherit; }
-.book-form input:focus, .book-form select:focus { outline: 2px solid var(--brand); border-color: var(--brand); }
-@media (max-width: 640px) { .book-form { padding: 1.1rem; } .book-form .row { grid-template-columns: 1fr; } .book-form input, .book-form select { font-size: 16px; } }
 
 /* ---- FAQ ---- */
 .faq-list { max-width: 780px; margin: 1.4rem auto 0; display: grid; gap: .7rem; }
@@ -730,3 +721,15 @@ ul { list-style: none; }
 .faq-item summary { cursor: pointer; font-weight: 700; color: var(--ink); }
 .faq-item p { margin-top: .6rem; color: var(--ink-2); font-size: .95rem; }
 .faq-links { display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem; margin-top: 1.4rem; }
+
+/* ---- Combined booking / contact card ---- */
+.anchor-offset { display: block; position: relative; top: -80px; visibility: hidden; height: 0; }
+.form-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg); overflow: hidden; }
+.form-tabs { display: grid; grid-template-columns: 1fr 1fr; background: var(--bg); }
+.form-tabs button { padding: .9rem .5rem; font: inherit; font-weight: 700; color: var(--muted); background: none; border: 0; border-bottom: 3px solid transparent; cursor: pointer; }
+.form-tabs button.active { color: var(--brand); background: var(--surface); border-bottom-color: var(--brand); }
+.form-card .contact-form { border: 0; border-radius: 0; margin: 0; }
+.form-card .contact-form[hidden] { display: none; }
+.book-form { display: grid; gap: .6rem; align-content: start; }
+.book-form input, .book-form select { width: 100%; }
+.book-note { font-size: .8rem; color: var(--muted); text-align: center; margin: 0; }

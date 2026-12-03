@@ -59,7 +59,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link rel="stylesheet" href="styles.css?v=20261203">
+    <link rel="stylesheet" href="styles.css?v=20261204">
     <!-- Google Tag Manager -->
     <script>
     (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
@@ -440,59 +440,9 @@
     </div>
 </section>
 
-<!-- BOOK FIRST LESSON -->
-<section id="book" class="section book">
-    <div class="container">
-        <div class="section-head">
-            <span class="eyebrow"><i class="fas fa-calendar-check"></i> Quick Booking</span>
-            <h2>Book Your <span class="grad-text">First Lesson</span></h2>
-            <p class="section-sub">Tell us a little about you and we'll message you on WhatsApp to confirm your first lesson.</p>
-        </div>
-        <form class="book-form" id="bookForm">
-            <div class="row">
-                <input type="text" name="name" placeholder="Your name" required>
-                <select name="location" required>
-                    <option value="">Pick-up area</option>
-                    <option>Stevenage</option>
-                    <option>Hitchin</option>
-                    <option>Letchworth</option>
-                    <option>Baldock</option>
-                    <option>Welwyn Garden City</option>
-                    <option>Other nearby</option>
-                </select>
-            </div>
-            <div class="row">
-                <select name="gearbox" required>
-                    <option value="">Manual or automatic?</option>
-                    <option>Manual</option>
-                    <option>Automatic</option>
-                    <option>Not sure yet</option>
-                </select>
-                <select name="experience" required>
-                    <option value="">Previous driving experience</option>
-                    <option>Complete beginner</option>
-                    <option>Some lessons already</option>
-                    <option>Failed a test before</option>
-                    <option>Returning after a break</option>
-                </select>
-            </div>
-            <div class="row">
-                <select name="times" required>
-                    <option value="">Preferred lesson times</option>
-                    <option>Weekday mornings</option>
-                    <option>Weekday afternoons</option>
-                    <option>Weekday evenings</option>
-                    <option>Weekends</option>
-                    <option>Flexible</option>
-                </select>
-                <button type="submit" class="btn btn-whats"><i class="fab fa-whatsapp"></i> Book Your First Lesson</button>
-            </div>
-        </form>
-    </div>
-</section>
-
 <!-- CONTACT + MAP -->
 <section id="contact" class="section contact">
+    <span id="book" class="anchor-offset"></span>
     <div class="container">
         <div class="section-head">
             <span class="eyebrow">Get Started</span>
@@ -511,8 +461,34 @@
                     <a href="https://www.tiktok.com/@drivexpertdrivingschool1" target="_blank" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
                 </div>
             </div>
-            <form class="contact-form" action="https://formspree.io/f/mldnvqpw" method="POST">
-                <h3>Send us a message</h3>
+            <div class="form-card">
+                <div class="form-tabs" role="tablist">
+                    <button type="button" class="active" data-tab="bookForm" role="tab">Book First Lesson</button>
+                    <button type="button" data-tab="msgPanel" role="tab">Send a Message</button>
+                </div>
+                <form class="contact-form tab-panel book-form" id="bookForm">
+                    <input type="text" name="name" placeholder="Your name" required>
+                    <select name="location" required>
+                        <option value="">Pick-up area</option>
+                        <option>Stevenage</option><option>Hitchin</option><option>Letchworth</option><option>Baldock</option><option>Welwyn Garden City</option><option>Other nearby</option>
+                    </select>
+                    <select name="gearbox" required>
+                        <option value="">Manual or automatic?</option>
+                        <option>Manual</option><option>Automatic</option><option>Not sure yet</option>
+                    </select>
+                    <select name="experience" required>
+                        <option value="">Previous driving experience</option>
+                        <option>Complete beginner</option><option>Some lessons already</option><option>Failed a test before</option><option>Returning after a break</option>
+                    </select>
+                    <select name="times" required>
+                        <option value="">Preferred lesson times</option>
+                        <option>Weekday mornings</option><option>Weekday afternoons</option><option>Weekday evenings</option><option>Weekends</option><option>Flexible</option>
+                    </select>
+                    <button type="submit" class="btn btn-whats btn-block"><i class="fab fa-whatsapp"></i> Book on WhatsApp</button>
+                    <p class="book-note">We'll reply on WhatsApp to confirm your first lesson.</p>
+                </form>
+                <form class="contact-form tab-panel" id="msgPanel" hidden action="https://formspree.io/f/mldnvqpw" method="POST">
+                
                 <div class="row">
                     <input type="text" name="name" placeholder="Your name" required>
                     <input type="email" name="email" placeholder="Email address" required>
@@ -532,6 +508,7 @@
                 <textarea name="message" rows="4" placeholder="Tell us about your goals…" required></textarea>
                 <button type="submit" class="btn btn-primary btn-block">Send Message <i class="fas fa-paper-plane"></i></button>
             </form>
+            </div>
             <div class="contact-map">
                 <iframe
                     src="https://www.google.com/maps?q=DriveXpert+Driving+School&ll=51.926506,-0.1731403&z=16&output=embed"

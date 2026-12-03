@@ -250,3 +250,9 @@ document.getElementById('bookForm')?.addEventListener('submit', e => {
     ].join('\n');
     window.open('https://wa.me/447957197984?text=' + encodeURIComponent(msg), '_blank', 'noopener');
 });
+
+// Booking / message tabs
+document.querySelectorAll('.form-tabs button').forEach(btn => btn.addEventListener('click', () => {
+    document.querySelectorAll('.form-tabs button').forEach(b => b.classList.toggle('active', b === btn));
+    document.querySelectorAll('.form-card .tab-panel').forEach(p => { p.hidden = p.id !== btn.dataset.tab; });
+}));
