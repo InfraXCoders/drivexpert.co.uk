@@ -692,3 +692,20 @@ ul { list-style: none; }
 .ready-lightbox .rl-next { right: 22px; }
 .ready-lightbox .rl-close:hover,
 .ready-lightbox .rl-nav:hover { background: rgba(255, 255, 255, 0.2); }
+
+/* ---- Pass-rate footnote ---- */
+.passrate-note { font-size: .72rem; color: var(--muted); text-align: center; margin: -.4rem 0 .9rem; }
+.passrate-note a { color: var(--muted); text-decoration: underline; }
+.passrate-detail { margin-top: 1.1rem; font-size: .8rem; color: var(--muted); line-height: 1.5; }
+
+/* ---- Nervous learners ---- */
+.nervous { background: linear-gradient(180deg, #f0fdfa, var(--bg)); }
+.nervous .section-sub { max-width: 640px; margin: .8rem auto 0; color: var(--ink-2); }
+.nervous-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1rem; margin-top: 1.8rem; }
+.nervous-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.2rem 1rem; text-align: center; box-shadow: var(--shadow-sm); }
+.nervous-card i { font-size: 1.5rem; color: var(--brand); margin-bottom: .6rem; }
+.nervous-card h3 { font-size: 1rem; margin-bottom: .35rem; }
+.nervous-card p { font-size: .85rem; color: var(--muted); }
+.nervous-cta { display: flex; flex-wrap: wrap; justify-content: center; gap: .8rem; margin-top: 1.8rem; }
+@media (max-width: 1024px) { .nervous-grid { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 640px) { .nervous-grid { grid-template-columns: 1fr 1fr; } .nervous-cta .btn { flex: 1; } }
