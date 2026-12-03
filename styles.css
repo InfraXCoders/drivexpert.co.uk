@@ -723,3 +723,10 @@ ul { list-style: none; }
 .book-form input, .book-form select { width: 100%; padding: .8rem .9rem; border: 1px solid var(--line); border-radius: 10px; background: #fff; font: inherit; }
 .book-form input:focus, .book-form select:focus { outline: 2px solid var(--brand); border-color: var(--brand); }
 @media (max-width: 640px) { .book-form { padding: 1.1rem; } .book-form .row { grid-template-columns: 1fr; } .book-form input, .book-form select { font-size: 16px; } }
+
+/* ---- FAQ ---- */
+.faq-list { max-width: 780px; margin: 1.4rem auto 0; display: grid; gap: .7rem; }
+.faq-item { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: .9rem 1.1rem; box-shadow: var(--shadow-sm); }
+.faq-item summary { cursor: pointer; font-weight: 700; color: var(--ink); }
+.faq-item p { margin-top: .6rem; color: var(--ink-2); font-size: .95rem; }
+.faq-links { display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem; margin-top: 1.4rem; }
