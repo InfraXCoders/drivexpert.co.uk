@@ -733,3 +733,12 @@ ul { list-style: none; }
 .book-form { display: grid; gap: .6rem; align-content: start; }
 .book-form input, .book-form select { width: 100%; }
 .book-note { font-size: .8rem; color: var(--muted); text-align: center; margin: 0; }
+
+/* ---- Typed review quotes ---- */
+.rquote-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; margin: 1.6rem 0 2rem; }
+.rquote { margin: 0; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.2rem; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; gap: .6rem; }
+.rq-stars { color: var(--gold); letter-spacing: 2px; }
+.rquote blockquote { margin: 0; color: var(--ink-2); font-size: .92rem; flex: 1; }
+.rquote figcaption { font-size: .8rem; color: var(--muted); }
+.rquote figcaption strong { color: var(--ink); }
+.rquote figcaption a { color: var(--brand); font-weight: 600; }
